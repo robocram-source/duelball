@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DuelBall – Support &amp; Datenschutz / Support &amp; Privacy</title>
+<meta name="description" content="Support und Datenschutzerklärung für DuelBall – Pong mit Hindernissen. Support and privacy policy for DuelBall – Pong with obstacles.">
+<style>
+  :root{
+    --bg:#000000;
+    --ink:#f2f2f2;
+    --dim:#9a9a9a;
+    --line:#2a2a2a;
+    --phosphor:#b8ffce;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Courier New",Courier,monospace;
+    line-height:1.65;
+    padding:48px 20px 80px;
+    display:flex;
+    justify-content:center;
+  }
+  main{width:100%;max-width:640px;}
+
+  /* Pong divider: paddle · ball · paddle */
+  .pong{
+    display:flex;align-items:center;gap:10px;
+    margin:40px 0;
+  }
+  .pong .net{flex:1;border-top:2px dashed var(--line);}
+  .pong .paddle{width:4px;height:22px;background:var(--ink);}
+  .pong .ball{width:8px;height:8px;background:var(--phosphor);}
+
+  header h1{
+    font-size:2rem;
+    letter-spacing:.35em;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+  header .score{
+    color:var(--dim);
+    font-size:.85rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    margin-top:6px;
+  }
+
+  h2{
+    font-size:1rem;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+    color:var(--phosphor);
+    margin:48px 0 14px;
+  }
+  p{margin-bottom:14px;}
+  p.en{color:var(--dim);font-size:.95rem;}
+
+  a{color:var(--phosphor);text-decoration:underline;text-underline-offset:3px;}
+  a:focus-visible{outline:2px solid var(--phosphor);outline-offset:3px;}
+
+  .contact{
+    border:1px solid var(--line);
+    padding:18px 20px;
+    margin:8px 0 4px;
+  }
+  .contact .label{color:var(--dim);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;}
+  .contact .mail{font-size:1.05rem;word-break:break-all;}
+
+  footer{
+    margin-top:56px;
+    color:var(--dim);
+    font-size:.8rem;
+    letter-spacing:.1em;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>DuelBall</h1>
+    <p class="score">Pong mit Hindernissen · Pong with obstacles</p>
+  </header>
+
+  <div class="pong" aria-hidden="true">
+    <span class="paddle"></span><span class="net"></span><span class="ball"></span><span class="net"></span><span class="paddle"></span>
+  </div>
+
+  <h2>Support</h2>
+  <p>Fragen, Probleme oder Feedback zu DuelBall? Schreib mir eine E-Mail – ich antworte in der Regel innerhalb weniger Tage.</p>
+  <p class="en">Questions, problems, or feedback about DuelBall? Send me an email – I usually reply within a few days.</p>
+
+  <div class="contact">
+    <p class="label">Kontakt / Contact</p>
+    <p class="mail"><a href="mailto:marc_boes96@web.de">marc_boes96@web.de</a></p>
+  </div>
+
+  <h2>Datenschutz</h2>
+  <p>DuelBall erfasst, speichert und überträgt keine personenbezogenen Daten. Die App enthält keine Analyse-Tools, keine Werbung und keine Benutzerkonten. Es werden keine Daten an Dritte weitergegeben. Alle Spielstände verbleiben ausschließlich lokal auf deinem Gerät und werden gelöscht, wenn du die App deinstallierst.</p>
+  <p>Da keine Daten erhoben werden, fallen auch keine Daten an, die eingesehen, berichtigt oder gelöscht werden könnten. Bei Fragen zum Datenschutz erreichst du mich unter der oben genannten E-Mail-Adresse.</p>
+
+  <h2>Privacy Policy</h2>
+  <p class="en">DuelBall does not collect, store, or transmit any personal data. The app contains no analytics, no advertising, and no user accounts. No data is shared with third parties. All game progress is stored locally on your device only and is deleted when you uninstall the app.</p>
+  <p class="en">Since no data is collected, there is no data that could be accessed, corrected, or deleted. If you have any questions about privacy, you can reach me at the email address above.</p>
+
+  <div class="pong" aria-hidden="true">
+    <span class="paddle"></span><span class="net"></span><span class="ball"></span><span class="net"></span><span class="paddle"></span>
+  </div>
+
+  <footer>
+    <p>Anbieter / Provider: Marc Boes · Karlsruhe, Deutschland</p>
+    <p>Stand / Last updated: Juni / June 2026</p>
+  </footer>
+</main>
+</body>
+</html>
